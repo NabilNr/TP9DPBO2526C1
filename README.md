@@ -25,6 +25,4 @@ Saya Khalifa Nabil Nur mengerjakan evaluasi Tugas Praktikum 9 dalam mata kuliah 
 
 ## DOKUMENTASI
 
-
-https://github.com/user-attachments/assets/c974604f-a221-4943-8a18-86b44ca70058
-
+https://github.com/user-attachments/assets/1f9ee391-f2a2-483e-9e54-c4f69e1c4b09
